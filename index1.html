@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+
+    <style>
+        body {
+            background-color: #f0f4ff;
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1 {
+            background-color: #5145a5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #5145a5;
+        }
+
+        p {
+            font-size: 16px;
+            color: #333;
+        }
+
+        img {
+            border: 3px solid purple;
+            border-radius: 10px;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            background-color: #5145a5;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid #5145a5;
+            border-radius: 10px;
+            width: 350px;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: #5145a5;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: purple;
+        }
+
+        hr {
+            border: 1px solid purple;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Our Library</h1>
+
+    <p><b>Library Management System</b> helps students
+    explore and borrow books easily.</p>
+
+    <hr>
+
+    <h2>Our Library</h2>
+    <img src="library.jpg" alt="Library Image" width="200">
+    <br><br>
+
+    <a href="https://www.google.com">Explore More</a>
+
+    <h2>Book Categories</h2>
+    <ul>
+        <li>Science</li>
+        <li>Technology</li>
+        <li>Fiction</li>
+    </ul>
+
+    <h3>Steps to Borrow a Book</h3>
+    <ol>
+        <li>Register</li>
+        <li>Select a Book</li>
+        <li>Submit Request</li>
+    </ol>
+
+    <h2>Available Books</h2>
+
+    <table>
+        <tr>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Availability</th>
+        </tr>
+
+        <tr>
+            <td>HTML Basics</td>
+            <td>John</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>CSS Guide</td>
+            <td>David</td>
+            <td>Available</td>
+        </tr>
+    </table>
+
+    <h2>Student Registration</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <label>Select Book:</label>
+        <select>
+            <option>HTML Basics</option>
+            <option>CSS Guide</option>
+            <option>JavaScript</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <textarea placeholder="Enter address"></textarea>
+        <br><br>
+
+        <input type="checkbox"> Agree to library rules
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <hr>
+
+    <p><b>Happy Reading!</b></p>
+
+</body>
+</html>
